@@ -1,4 +1,5 @@
 {
+  "compatibility_date": "2026-12-01",
   "assets": {
     "not_found_handling": "single-page-application",
     "directory": "dist",
